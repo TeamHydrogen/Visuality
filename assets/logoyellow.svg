@@ -1,0 +1,26 @@
+<svg width="256" height="268" viewBox="0 0 256 268" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect y="6" width="256" height="256" rx="50" fill="#FFDB4D"/>
+<g filter="url(#filter0_d_2_122)">
+<rect x="110.145" y="131.475" width="35.025" height="93.975" fill="white" stroke="white"/>
+<rect x="98.355" y="94.14" width="58.605" height="8.17" fill="white" stroke="white"/>
+<rect x="98.355" y="88.245" width="58.605" height="11.445" rx="5.7225" fill="white" stroke="white"/>
+<rect x="0.5" y="-0.5" width="35.025" height="2.58826" transform="matrix(1 0 0 -1 109.645 228.538)" fill="white" stroke="white"/>
+<rect x="0.5" y="-0.5" width="35.025" height="3.86978" rx="1.93489" transform="matrix(1 0 0 -1 109.645 230.845)" fill="white" stroke="white"/>
+<path d="M105.715 124.752L98.8375 109.36H156.15L148.732 124.752H105.715Z" fill="white" stroke="white"/>
+<rect x="120.625" y="36.5" width="14.065" height="42.885" rx="7.0325" fill="white" stroke="white"/>
+<rect x="174.081" y="45.2221" width="14.065" height="42.885" rx="7.0325" transform="rotate(45 174.081 45.2221)" fill="white" stroke="white"/>
+<rect x="71.7071" y="54.5125" width="14.065" height="42.885" rx="7.0325" transform="rotate(-45 71.7071 54.5125)" fill="white" stroke="white"/>
+</g>
+<defs>
+<filter id="filter0_d_2_122" x="38.1201" y="0" width="179.494" height="267.845" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="18"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2_122"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2_122" result="shape"/>
+</filter>
+</defs>
+</svg>
